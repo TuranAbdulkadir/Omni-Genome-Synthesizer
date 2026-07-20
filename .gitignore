@@ -1,0 +1,18 @@
+# Core
+core/build/
+core/*.o
+core/omni_aligner
+
+# API
+api/__pycache__/
+api/*.pyc
+api/.venv/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+
+# General
+.vscode/
+.idea/
+.DS_Store
